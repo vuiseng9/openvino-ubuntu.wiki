@@ -1,6 +1,5 @@
+# Checklist to supported samples/demos
 
-### Checklist to supported samples/demos
-```
 MO_TF
 - [x] Converting YOLO from DarkNet to Tensorflow and then to IR
 - [ ] Converting FaceNet from TensorFlow
