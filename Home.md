@@ -24,4 +24,4 @@
 - [x] Benchmark Application
 - [ ] Validation Application - validation scoring
 
-# [Demos](https://docs.openvinotoolkit.org/latest/_docs_IE_DG_Samples_Overview.html)
+## [Demos](https://docs.openvinotoolkit.org/latest/_docs_IE_DG_Samples_Overview.html)
