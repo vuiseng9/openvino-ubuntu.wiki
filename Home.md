@@ -24,5 +24,4 @@ MO_TF
 - [x] Object Detection for SSD С++ Sample
 - [ ] Perfcheck Sample - Performance estimation using asynchronous mode.
 - [x] Benchmark Application
-- [ ] Validation Application - validation scoring, quite long
-
+- [ ] Validation Application - validation scoring
