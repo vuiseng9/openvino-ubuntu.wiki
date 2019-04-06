@@ -6,9 +6,7 @@
 - [ ] Converting DeepSpeech from TensorFlow
 - [ ] Converting Language Model on One Billion Word Benchmark from TensorFlow
 - [ ] Converting Neural Collaborative Filtering Model from TensorFlow*
-- [x] Converting TensorFlow* Object Detection API Models 
-      
-      ```scripts/run_mo_tf-obj-det.sh```
+- [x] Converting TensorFlow* Object Detection API Models ```scripts/run_mo_tf-obj-det.sh```
 - [ ] Converting TensorFlow*-Slim Image Classification Model Library Models
 - [ ] Converting CRNN Model from TensorFlow*
 
